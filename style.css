@@ -1,0 +1,220 @@
+:root {
+    --bg: #0d0d0d;
+    --accent: #00ff41;
+    --text: #ffffff;
+    --card-bg: #1a1a1a;
+    --padding: clamp(1rem, 5vw, 10%);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-family: 'Courier New', monospace;
+    scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem var(--padding);
+    background: rgba(13, 13, 13, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    text-shadow: 0 0 8px var(--accent);
+}
+
+/* ================= HERO & SECTIONS ================= */
+.hero, .skills-section {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem var(--padding);
+}
+
+.portfolio-img, .skill-img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%; /* Perfect circle */
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent);
+}
+
+.about-content, .skill-content {
+    max-width: 700px;
+    margin-top: 2rem;
+}
+
+.hobby-list, .skill-list {
+    list-style: none;
+    margin-top: 1rem;
+    color: var(--accent);
+}
+
+/* ================= PROJECTS ================= */
+.project-section {
+    padding: 4rem var(--padding);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+    color: var(--accent);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.4s ease;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 20px rgba(0, 255, 65, 0.1);
+}
+
+.project-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px; 
+    margin-bottom: 15px;
+    filter: grayscale(100%);
+    transition: 0.4s ease;
+}
+
+.project-card:hover .project-img {
+    filter: grayscale(0%);
+}
+
+/* ================= LOGO ================= */
+.logo {
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #00ff41, #00d4ff, #bc13fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ================= CONTACT ================= */
+.contact-section {
+    padding: 4rem var(--padding);
+    text-align: center;
+}
+
+.contact-list {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.contact-list li {
+    margin: 1rem 0;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.contact-list a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    background-color: grey;
+    border: 3px solid var(--accent);
+    background-color: var(--bg);
+
+}
+
+/* ================= FOOTER ================= */
+.simple-footer {
+    padding: 3rem var(--padding);
+    background: #050505;
+    border-top: 1px solid #222;
+}
+
+.footer-wrap {
+    display: flex;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ================= MOBILE RESPONSIVENESS ================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .hero {
+        padding-top: 2rem;
+    }
+}
