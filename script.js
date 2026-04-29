@@ -14,7 +14,7 @@ function type() {
 // 2. Navbar Scroll Effect (Optimized)
 window.addEventListener('scroll', () => {
     const navbar = document.querySelector('.navbar');
-    // Using classList is cleaner than changing inline styles
+    
     if (window.scrollY > 50) {
         navbar.style.borderBottomColor = 'var(--accent)';
         navbar.style.boxShadow = '0 5px 15px rgba(0, 255, 65, 0.1)';
@@ -28,8 +28,7 @@ window.addEventListener('scroll', () => {
 const logo = document.querySelector('.logo');
 if (logo) {
     logo.addEventListener('click', () => {
-        logo.style.filter = "hue-rotate(90deg)"; // A simpler way to shift the gradient colors
-        
+        logo.style.filter = "hue-rotate(90deg)"; 
         setTimeout(() => {
             logo.style.filter = "none";
         }, 200);
