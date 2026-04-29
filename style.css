@@ -6,7 +6,7 @@
     --padding: clamp(1rem, 5vw, 10%);
 }
 
-/* Reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -21,7 +21,7 @@ body {
     scroll-behavior: smooth;
 }
 
-/* ================= NAVBAR ================= */
+/*  NAVBAR */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -52,7 +52,7 @@ body {
     text-shadow: 0 0 8px var(--accent);
 }
 
-/* ================= HERO & SECTIONS ================= */
+/* HERO & SECTIONS  */
 .hero, .skills-section {
     min-height: 70vh;
     display: flex;
@@ -66,7 +66,7 @@ body {
 .portfolio-img, .skill-img {
     width: 500px;
     height: 500px;
-    border-radius: 50%; /* Perfect circle */
+    border-radius: 50%; 
     object-fit: cover;
     border: 3px solid var(--accent);
     margin-bottom: 20px;
@@ -93,7 +93,7 @@ body {
     color: var(--accent);
 }
 
-/* ================= PROJECTS ================= */
+/*  PROJECTS  */
 .project-section {
     padding: 4rem var(--padding);
 }
@@ -140,7 +140,7 @@ body {
     filter: grayscale(0%);
 }
 
-/* ================= LOGO ================= */
+/*  LOGO */
 .logo {
     font-size: clamp(1.2rem, 3vw, 2rem);
     font-weight: 900;
@@ -151,7 +151,7 @@ body {
     -webkit-text-fill-color: transparent;
 }
 
-/* ================= CONTACT ================= */
+/*  CONTACT */
 .contact-section {
     padding: 4rem var(--padding);
     text-align: center;
@@ -189,7 +189,7 @@ form {
 
 }
 
-/* ================= FOOTER ================= */
+/*  FOOTER */
 .simple-footer {
     padding: 3rem var(--padding);
     background: #050505;
@@ -203,7 +203,7 @@ form {
     color: #666;
 }
 
-/* ================= MOBILE RESPONSIVENESS ================= */
+/*  MOBILE RESPONSIVENESS  */
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
